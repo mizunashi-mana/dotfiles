@@ -15,9 +15,10 @@ Mac の aws cli を 2.42 以上にする。nixpkgs の awscli2 は unstable / ma
 - [x] `devenv shell lint-all` が通る
 - [x] 両ホスト（nishiyamanomacbook-air / -pro）の darwin 設定がビルドできる
 - [x] 両ホストの `homebrew.brews` に awscli が入り、home-manager の profile に Nix 版 `aws` が含まれない（`sam` / `session-manager-plugin` は残る）
-- [ ] レビューを取り込み CI が通った PR →
+- [x] レビューを取り込み CI が通った PR → https://github.com/mizunashi-mana/dotfiles/pull/348
 
 ## 作業ログ
 
 - 2026-12-23: 開始。override 案を試してビルドできることを確認した上で、Homebrew 案に決定。
 - 2026-12-23: 実装し、両ホストのビルドと brews・profile の中身を確認。`darwin-rebuild switch` の適用はユーザーが行う。
+- 2026-12-23: PR #348 を作成。`/autodev-review-pr` の指摘は Critical / Warning / Info とも 0 件で、取り込むものは無し。
