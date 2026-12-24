@@ -16,8 +16,9 @@
 
 - [x] `devenv shell lint-all` が通る
 - [x] `nishiyamanomacbook-pro` と `nishiyamanomacbook-air` の darwin 設定がビルドできる
-- [ ] レビューを取り込み CI が通った PR → <URL>
+- [x] レビューを取り込み CI が通った PR → https://github.com/mizunashi-mana/dotfiles/pull/349
 
 ## 作業ログ
 
 - 2026-12-25: 開始。上流 PR #150967 は未マージ。lint-all と Pro・Air のビルドが通ることを確かめた
+- 2026-12-25: PR #349 を作成。レビューは Critical 0 / Warning 0 / Info 0
