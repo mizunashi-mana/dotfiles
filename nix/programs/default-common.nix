@@ -32,7 +32,6 @@ let
     (import ./claude-code { inherit packages; })
     (import ./docker-client { inherit packages; })
     (import ./antigravity-cli { inherit packages; })
-    (import ./codex { inherit packages; })
     (import ./agent-skills { inherit packages inputs; })
     (import ./agent-skills-anthropic { inherit packages inputs; })
     (import ./agent-skills-mizunashi-mana { inherit packages inputs; })
