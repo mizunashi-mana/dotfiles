@@ -14,7 +14,6 @@
             review = ./skills/review;
           };
           settings = {
-            model = "claude-opus-5-6";
             enabledPlugins = {
               "cc-plugin-you-should-know@builtin" = true;
             };
