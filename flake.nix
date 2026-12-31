@@ -2,6 +2,10 @@
   description = "The mizunashi-mana's dotfiles";
 
   inputs = {
+    # NOTE: flake.lock で 1e69be93 に据え置いている。これより新しい nixpkgs では darwin で
+    # microsoft-gsl がビルドできず、onnxruntime 経由で依存する hermes-agent が落ちるため。
+    # update-pkgs を走らせると据え置きが外れるので、lock の nixpkgs を戻すこと。
+    # 上流: https://github.com/NixOS/nixpkgs/pull/607742 (nixpkgs-unstable に届いたら据え置きをやめる)
     nixpkgs = {
       url = "github:nixos/nixpkgs?ref=nixpkgs-unstable";
     };
